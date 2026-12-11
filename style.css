@@ -247,6 +247,21 @@ a {
     margin-top: 52px;
 }
 
+.top-post-grid {
+    margin-top: 52px;
+}
+
+.bottom-post-grid {
+    flex-wrap: wrap;
+    margin-top: 32px;
+    padding-top: 32px;
+    border-top: 1px solid #ddd;
+}
+
+.bottom-post-grid .post-card {
+    flex: 0 0 calc(50% - 15px);
+}
+
 .post-card {
     display: flex;
     flex: 1;
@@ -315,6 +330,115 @@ a {
     bottom: 0;
     left: 0;
     background: repeating-linear-gradient(130deg, #fff 0 5px, transparent 5px 11px);
+}
+
+.gh-image {
+    background: #ffc800;
+}
+
+.gh-art {
+    position: relative;
+    color: #fff;
+    font-size: 104px;
+    font-weight: 800;
+    letter-spacing: -8px;
+    line-height: 1;
+}
+
+.gh-art span {
+    position: absolute;
+    right: -10px;
+    bottom: -4px;
+    width: 7px;
+    height: 96px;
+    background: #111;
+}
+
+.settings-image {
+    background: #d82966;
+}
+
+.settings-art {
+    display: flex;
+    align-items: center;
+    gap: 18px;
+}
+
+.settings-art i {
+    display: block;
+}
+
+.settings-art i:first-child {
+    position: relative;
+    width: 126px;
+    height: 68px;
+    border-radius: 34px;
+    background: #fff;
+}
+
+.settings-art i:first-child::after {
+    content: "";
+    position: absolute;
+    top: 9px;
+    left: 9px;
+    width: 50px;
+    height: 50px;
+    border-radius: 50%;
+    background: #202223;
+}
+
+.settings-art i:last-child {
+    width: 68px;
+    height: 68px;
+    border: 14px solid #fff;
+    border-radius: 50%;
+    background: #202223;
+}
+
+.admin-image {
+    background: linear-gradient(120deg, #22a7df, #43cbe8);
+}
+
+.admin-art {
+    position: relative;
+    width: 220px;
+    height: 150px;
+}
+
+.admin-art i {
+    position: absolute;
+    display: block;
+}
+
+.admin-art i:first-child {
+    right: 28px;
+    top: 13px;
+    width: 142px;
+    height: 50px;
+    border: 15px solid #fff;
+    border-left-width: 7px;
+    border-radius: 50%;
+    transform: rotate(2deg);
+}
+
+.admin-art i:first-child::after {
+    content: "";
+    position: absolute;
+    right: -21px;
+    top: 5px;
+    width: 38px;
+    height: 24px;
+    border-radius: 5px 20px 20px 5px;
+    background: #fff;
+}
+
+.admin-art i:last-child {
+    left: 22px;
+    bottom: 0;
+    width: 86px;
+    height: 86px;
+    border: 9px solid #202223;
+    border-radius: 50%;
 }
 
 .card-content {
@@ -413,6 +537,11 @@ a {
         flex-direction: column;
         gap: 40px;
         margin-top: 32px;
+    }
+
+    .bottom-post-grid .post-card {
+        flex: auto;
+        width: 100%;
     }
 
     .card-content {
